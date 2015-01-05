@@ -1,4 +1,4 @@
-This repository is a Java based implementation that demonstrates the results of my exercise to determine how best to model the game of Poker. I currently have the following games of Poker implemented
+This repository is a Java based implementation that demonstrates the results of my exercise to determine how best to model the game of Poker. I currently have the following games of Poker implemented :
 
 * Western : aka 5 card stud
 * Deuces Wild : 5 card game where 2s are wild
@@ -6,3 +6,9 @@ This repository is a Java based implementation that demonstrates the results of 
 The implementation includes a simple application that simulates some players playing the given game, what the game thinks the strength is of each player's hand, as well as the player(s) that have won a given hand.
 
 Also included are unit tests that prove that the logic is correct for determining the strength of hand for each given player, as well as which player should be declared the winner.
+
+Directories present :
+* simulation : Bare bones Java applications that demonstrate the playing of the given game. In this simulation, there are no opportunities for players to take cards such as what one would expect playing draw poker for example. Instead, the games assume the cards available to the player are those that have ended up in the players hand.
+* src : Source code, Domain Model, common classes such as Card.
+* test : Houses all of the unit test classes.
+
