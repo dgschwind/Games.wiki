@@ -8,7 +8,7 @@ The implementation includes a simple application that simulates some players pla
 Also included are unit tests that prove that the logic is correct for determining the strength of hand for each given player, as well as which player should be declared the winner.
 
 Directories present :
-* **simulation** : Bare bones Java applications that demonstrate the playing of the given game. In this simulation, there are no opportunities for players to take cards such as what one would expect playing draw poker for example. Instead, the games assume the cards available to the player are those that have ended up in the players hand.
+* **simulation** : A bare bones Java application that demonstrate the playing of a given game that is specified by the end user, including the desired number of players. In this simulation, there are no opportunities for players to take cards such as what one would expect playing draw poker for example. Instead, the games assume the cards available to the player are those that have ended up in the players hand.
 * **src** : Source code, Domain Model, common classes such as Card.
 * **test** : Houses all of the JUnit test classes.
 
