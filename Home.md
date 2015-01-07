@@ -14,6 +14,6 @@ Directories present :
 * **test** : Houses all of the JUnit test classes.
 
 ### Domain Model
-One interesting aspect of this work was to try and encapsulate the order of what kind of hand (e.g. Four of a Kind) can beat another kind of hand without resorting to if statements in the like in client code.
+One interesting aspect of this work was to try and encapsulate the order of what kind of hand (e.g. Four of a Kind) can beat another kind of hand without resorting to if statements and the like in client code. So, what I did instead was to implement the HandStrength hierarchy of classes, and they know internally which type of hand beats another kind of hand based upon rank alone. This works will in trying to determine which player has won a given hand, as _usually_ HandStrength (e.g. four Tens, or Full House with Aces) alone can determine the winner of a hand. But of course, there are times when say the strongest hands for a given game are two King high Flushes, and further evaluation is required to determine which of those two hands is actually stronger by comparing the second, third, fourth, and sometimes fifth highest card.
 
 ![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/cardgames/poker/common/HandStrengthClassDiagram.png)
