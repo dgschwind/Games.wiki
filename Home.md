@@ -14,3 +14,5 @@ Directories present :
 * **test** : Houses all of the JUnit test classes.
 
 ![](https://github.com/dgschwind/Games/src/org/douggschwind/games/cardgames/poker/common/HandStrengthClassDiagram.png)
+
+![](www.cnn.com)
