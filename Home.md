@@ -14,5 +14,6 @@ Directories present :
 * **test** : Houses all of the JUnit test classes.
 
 ### Domain Model
+One interesting aspect of this work was to try and encapsulate the order of what kind of hand (e.g. Four of a Kind) can beat another kind of hand without resorting to if statements in the like in client code.
 
 ![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/cardgames/poker/common/HandStrengthClassDiagram.png)
