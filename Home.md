@@ -13,4 +13,6 @@ Directories present :
 * **src** : Source code, Domain Model, common classes such as Card.
 * **test** : Houses all of the JUnit test classes.
 
+### Domain Model
+
 ![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/cardgames/poker/common/HandStrengthClassDiagram.png)
