@@ -2,6 +2,7 @@ This repository is a Java based implementation that demonstrates the results of 
 
 * **Western** : aka 5 card stud
 * **Deuces Wild** : 5 card game where 2s are wild
+* **One Eyed Jacks Wild** : 5 card game where the Jack of Spades and the Jack of Hearts are wild
 
 The implementation includes a simple application that simulates some players playing the given game, what the game thinks the strength is of each player's hand, as well as the player(s) that have won a given hand.
 
