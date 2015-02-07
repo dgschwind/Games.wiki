@@ -23,4 +23,7 @@ This is a pretty nice separation of concerns as the dealt ActionCard knows what 
 
 Here is what the different concrete subclasses handle:
 
-* 
+* Advance To Card - This class of ActionCards are those where the card says advance to Boardwalk or Illinois Ave, go back three spaces, nearest Utility, etc., including go directly to Jail.
+* GetOutOfJailFreeCard - Pretty straightforward here
+* PlayerCreditCard - The Player is to receive a payment from the Bank
+* PlayerDebitCard - The Player is to make a payment to the Bank
