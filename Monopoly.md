@@ -4,4 +4,5 @@ For instance, here are the kinds of problems that one faces with trying to provi
 
 * How to model the game board spaces? What responsibility do they have?
 * How to model the concept of a Monopoly? e.g. The light blue properties of Park Place and Boardwalk
-* 
+* How to model what it means to own one of the elements on the game board that can be privately held, which player owns it, is it in mortgage, are there any improvements (houses or hotels) made upon it?
+* How to model the Chance and Community Chest decks of cards, and more specifically, how to take the action noted on one of those cards when dealt to a player that lands on one of those spaces.
