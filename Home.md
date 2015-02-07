@@ -2,7 +2,7 @@ This repository houses Java 8 based implementations that demonstrate the results
 
 ### Domain Models
 
-As Eric Evans asserts in Domain Driven Design, model choices are heavily influenced by _utility_.
+As Eric Evans asserts in [Domain Driven Design](https://domainlanguage.com/ddd/), model choices are heavily influenced by _utility_.
 
 ### What you will find here
 
