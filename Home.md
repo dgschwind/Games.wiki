@@ -4,6 +4,8 @@ This repository houses Java 8 based implementations that demonstrate the results
 
 As Eric Evans asserts in Domain Driven Design, model choices are heavily influenced by _utility_.
 
+### What you will find here
+
 Beyond the implementation of these games, I have also provided JUnit based unit tests that increase my confidence that I don't have a defect lurking somewhere.
 
 I have created a wiki page per type of game to present that content specifically for that context.
