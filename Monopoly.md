@@ -20,3 +20,7 @@ It turns out that these two decks of cards were fairly easy to implement since a
 This is a pretty nice separation of concerns as the dealt ActionCard knows what it represents, and can instruct the Monopoly game in progress instance of what needs to occur, leaving the executing of that that needs to occur to be handled by the Monopoly game in progress rather than attempting to carry out the action itself. That would simply make the ActionCard have to have too much information, and quite frankly, very likely break encapsulation of data for which some other entity in the mix is actually responsible.
 
 ![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/ActionCard.png)
+
+Here is what the different concrete subclasses handle:
+
+* 
