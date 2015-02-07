@@ -1,1 +1,1 @@
-goes here.
+Wow, when you think of the game of Monopoly, and I am talking about the plain vanilla edition of it, not considering the later follow on versions of it that are Star Trek or Seinfeld variants, this game has a lot of things to model and get right.
