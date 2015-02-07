@@ -4,7 +4,7 @@ This repository houses Java 8 based implementations that demonstrate the results
 
 As Eric Evans asserts in [Domain Driven Design](https://domainlanguage.com/ddd/), model choices are heavily influenced by _utility_, as opposed to their reflection of the real physical world. Those model choices that offer the easiest way to reliably implement, understand, and communicate the software solution to a given problem, are those that should rise to the top of the list for use.
 
-It is entirely possible the Domain Model choices you find here can be improved upon. I haven't worked on these problems for a great length of time, and others who have may have started with some of the model choices you find here and later learned over time of better ways to implement these. However, the model choices you find here were generally those that struck me as being appropriate enough for this exercise, and something I didn't exhaustively attempt to compare with a multitude of other model alternatives.
+It is entirely possible the Domain Model choices you find here can be improved upon. I haven't worked on these problems for a great length of time, and others who have may have started with some of the model choices you find here may later learned over time of better model choices that offered greater _utility_. However, the model choices you find here were generally those that struck me as being appropriate for this exercise, some of which were actively tuned as I increased the capabilities of the overall model and something I didn't exhaustively attempt to compare with a multitude of other model alternatives.
 
 ### What you will find here
 
