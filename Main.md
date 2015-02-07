@@ -1,0 +1,6 @@
+This repository is a Java 8 based implementation that demonstrates the results of my exercise to determine how best to model certain games of interest to me such as Poker and Monopoly. Of course, best refers to my best efforts to implement such games where the Domain Model is well factored, there are no Don't Repeat Yourself (DRY) violations, and I would like to think that someone other than me could review my code and easily fix a defect should one present itself.
+
+I have created a wiki page per type of game to present that content specifically for that context.
+
+[[Poker|Poker]]
+
