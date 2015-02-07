@@ -29,3 +29,4 @@ Here is what the different concrete subclasses handle:
 * PlayerCreditCard - The Player is to receive a payment from the Bank
 * PerPlayerDebitCard - The Player is to make a payment to each of their opponents
 * PlayerDebitCard - The Player is to make a payment to the Bank
+* PerPropertyDebitCard - This represents those cards that mandate the Player dealt the card must make a payment to the Bank that represents some amount per House and some amount per Hotel owned on all properties.
