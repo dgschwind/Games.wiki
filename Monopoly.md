@@ -14,6 +14,8 @@ For instance, here are the kinds of problems that one faces with trying to provi
 
 ##Board Spaces
 
+A BoardSpace instance represents one of the 40 spaces on which a Player can land in the game of Monopoly. At a high level, some of these spaces are public spaces such as Go! or Free Parking, and others are spaces which can be privately held such as Properties, Railroads, or Utilities.
+
 ![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/BoardSpace.png)
 
 ##Monopoly Definitions
