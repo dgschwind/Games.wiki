@@ -14,7 +14,9 @@ For instance, here are the kinds of problems that one faces with trying to provi
 
 ##Board Spaces
 
-A BoardSpace instance represents one of the 40 spaces on which a Player can land in the game of Monopoly. At a high level, some of these spaces are public spaces such as Go! or Free Parking, and others are spaces which can be privately held such as Properties, Railroads, or Utilities.
+A BoardSpace instance represents one of the 40 spaces on which a Player can land in the game of Monopoly. At a high level, some of these spaces are public spaces such as Go! or Free Parking, and others are spaces which can be privately held such as Properties, Railroads, or Utilities. Note that PrivateBoardSpace instances have a Title which can be a Title or a TitleDeed instance.
+
+This area of the implementation also leverages double dispatch wherein when a Player lands on a given BoardSpace, the BoardSpace instance is asked to `takeAction(Monopoly gameInProgress)`, which in turn calls back upon a public method on the Monopoly class implemented specifically to handle that condition.
 
 ![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/BoardSpace.png)
 
