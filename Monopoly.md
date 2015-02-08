@@ -14,6 +14,8 @@ For instance, here are the kinds of problems that one faces with trying to provi
 
 ##Board Spaces
 
+![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/BoardSpace.png)
+
 ##Monopoly Definitions
 This portion of the Domain Model serves to house what Titles (e.g. Park Place and Boardwalk) when held all by the same Player, constitute a Monopoly over those Titles by that Player and as such the Player can charge additional rent or usage fees. Also here is where is housed which Player owns a given Title, if any, purchase price, mortgage value, mortgage lifting price, whether or not the Title is currently in a state of being mortgaged, the cost to build a house or hotel, and rent prices.
 
