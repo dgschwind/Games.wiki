@@ -12,6 +12,8 @@ For instance, here are the kinds of problems that one faces with trying to provi
 
 ##Top Level
 
+![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/Main.png)
+
 ##Board Spaces
 
 A BoardSpace instance represents one of the 40 spaces on which a Player can land in the game of Monopoly. At a high level, some of these spaces are public spaces such as Go! or Free Parking, and others are spaces which can be privately held such as Properties, Railroads, or Utilities. Note that PrivateBoardSpace instances have a Title which can be a Title or a TitleDeed instance.
@@ -24,6 +26,10 @@ This area of the implementation also leverages double dispatch wherein when a Pl
 This portion of the Domain Model serves to house what Titles (e.g. Park Place and Boardwalk) when held all by the same Player, constitute a Monopoly over those Titles by that Player and as such the Player can charge additional rent or usage fees. Also here is where is housed which Player owns a given Title, if any, purchase price, mortgage value, mortgage lifting price, whether or not the Title is currently in a state of being mortgaged, the cost to build a house or hotel, and rent prices.
 
 ![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/Title.png)
+
+##Game Playing Strategies
+
+![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/Strategy.png)
 
 ##Chance and Community Chest
 It turns out that these two decks of cards were fairly easy to implement since all of the variants of the cards that you can find between the two decks can be described as one of about nine different kinds. An interesting part of this implementation is that ActionCard instances do not themselves really take an interesting action. Instead, the concrete subclasses of ActionCard take a Monopoly (the game) instance and when one of these cards is dealt to a Player, the card is asked to `takeAction(Monopoly gameInProgress, Player player, DiceRollResult diceRollResult)` which results in the Monopoly game instance being called back in a double-dispatch kind of fashion to carry out the action prescribed on the dealt card.
