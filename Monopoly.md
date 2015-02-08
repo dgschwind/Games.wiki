@@ -28,6 +28,7 @@ This portion of the Domain Model serves to house what Titles (e.g. Park Place an
 ![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/Title.png)
 
 ##Game Playing Strategies
+This part of the implementation attempts to shed light on the kinds of strategies that different players employ during the game. It could consume a large amount of time attempting to automate how two players would negotiate on the price of a given property should one Player be interested in buying a Title currently owned by an opponent, and as such, I made no effort to implement such a buying/selling type of policy.
 
 ![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/Strategy.png)
 
