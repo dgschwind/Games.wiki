@@ -16,3 +16,4 @@ I have created a wiki page per type of game to present that content specifically
 
 * [[Monopoly|Monopoly]]
 * [[Poker based games|Poker]]
+* [[Tic Tac Toe]]
