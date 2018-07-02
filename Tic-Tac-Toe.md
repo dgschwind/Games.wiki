@@ -1,0 +1,1 @@
+Writing this simple UI using React to understand how OO and React can co-exist and what that looks like.
