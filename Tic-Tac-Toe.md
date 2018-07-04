@@ -9,4 +9,7 @@ This is a basic implementation of the game Tic Tac Toe, using React.js, such tha
 
 ## What do I like about this implementation
 
+### Player
+
 ## What about testing?
+Excellent point. More work forthcoming.
