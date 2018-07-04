@@ -2,6 +2,9 @@ This is a basic implementation of the game Tic Tac Toe, using React.js, such tha
 
 ## Model
 
+* Player : Knows only whether the instance's symbol is X or O
+* Square : Knows how to render itself, and to update its rendered form when a Player has selected it
+
 ## What do I like about this implementation
 
 ## What about testing?
