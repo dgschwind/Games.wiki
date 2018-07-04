@@ -1,15 +1,15 @@
 This is a basic implementation of the game Tic Tac Toe, using React.js, such that a mouse is shared between the two players. I wrote this, starting from a React tutorial for Tic Tac Toe, then provided an implementation that appealed to my OO sensibilities. Just trying to learn the basics of React along the way.
 
 ## Model
-
 * `Player` : Knows only whether the instance's symbol is X or O
 * `Square` : Knows how to render itself, and to update its rendered form when a Player has selected it
 * `Board` : Knows of all nine Square instances and if the game has been won by the current Player or ended in a tie
-* `TicTacToe` : Knows of the two Player instances that are playing the game, how to change the UI to reflect the next Player's turn, allows the end user the ability to elect to play again once a game has finished.
+* `TicTacToe` : Knows of the two Player instances that are playing the game, how to change the UI to reflect the next Player's turn, allows the end user the ability to elect to play again once a game has finished
 
 ## What do I like about this implementation
-
-### Player
+* `Player` itself is just a simple class, not a `React.Component`.
+* `Square` knows of the `Player` that has selected it and notifies its owner (`Board`), when an instance has been successfully selected
+* `Board` is notified by the `Square` instance that was selected, when successfully selected. This in turn notifies its owner (`TicTacToe`) via its `onSquareSelected` callback so that the game itself can determine if the current Player has won or if the game has ended in a tie, or if it is simply the next Player's turn. Board has methods that can be used to determine if the game has been won by the current Player (hasCurrentPlayerWonGame) or if the game has ended in a tie (haveAllSquaresBeenChosen).
 
 ## What about testing?
 Excellent point. More work forthcoming.
