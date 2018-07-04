@@ -5,6 +5,7 @@ This is a basic implementation of the game Tic Tac Toe, using React.js, such tha
 * `Player` : Knows only whether the instance's symbol is X or O
 * `Square` : Knows how to render itself, and to update its rendered form when a Player has selected it
 * `Board` : Knows of all nine Square instances and if the game has been won by the current Player or ended in a tie
+* `TicTacToe` : Knows of the two Player instances that are playing the game, how to change the UI to reflect the next Player's turn, allows the end user the ability to elect to play again once a game has finished.
 
 ## What do I like about this implementation
 
