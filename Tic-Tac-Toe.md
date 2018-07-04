@@ -6,11 +6,11 @@ This is a basic implementation of the game Tic Tac Toe, using React.js, such tha
 * `Board` : Knows of all nine Square instances and if the game has been won by the current Player or ended in a tie
 * `TicTacToe` : Knows of the two Player instances that are playing the game, how to change the UI to reflect the next Player's turn, allows the end user the ability to elect to play again once a game has finished
 
-## What do I like about this implementation
+## What I like about this implementation
 * `Player` itself is just a simple class, not a `React.Component`.
 * `Square` knows of the `Player` that has selected it and notifies its owner (`Board`), when an instance has been successfully selected
 * `Board` is notified by the `Square` instance that was selected, when successfully selected. This in turn notifies its owner (`TicTacToe`) via its `onSquareSelected` callback so that the game itself can determine if the current Player has won or if the game has ended in a tie, or if it is simply the next Player's turn. Board has methods that can be used to determine if the game has been won by the current Player (hasCurrentPlayerWonGame) or if the game has ended in a tie (haveAllSquaresBeenChosen). The `clear` method is available for use when the players decide to play another game.
-* `TicTacToe` is the only instance that knows of both `Player` instances.
+* `TicTacToe` is the only instance that knows of both `Player` instances. The `TicTacToe` instance is the only one that decides what to do when the current game has been won by the current `Player` or if the game has ended in a tie, or if it is simply the next player's turn. It does this by consulting certain methods of the `Board`, but the `Board` can only determine the current status of the game, it is `TicTacToe`'s responsibility to act upon that knowledge. If the game has been won by the current `Player` or has ended in a tie, an informative message is displayed beneath the `Board` itself and at that time also shows a **Play Again?** button.
 
 ## What about testing?
 Excellent point. More work forthcoming.
