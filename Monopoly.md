@@ -25,24 +25,24 @@ A BoardSpace instance represents one of the 40 spaces on which a Player can land
 
 This area of the implementation also leverages double dispatch wherein when a Player lands on a given BoardSpace, the BoardSpace instance is asked to `takeAction(Monopoly gameInProgress, Player player, int diceRollTotal)`, which in turn calls back upon a public method on the Monopoly class implemented specifically to handle that condition.
 
-![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/BoardSpace.png)
+![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/games/boardgames/monopoly/BoardSpace.png)
 
 ##Monopoly Definitions
 This portion of the Domain Model serves to house what Titles (e.g. Park Place and Boardwalk) when held all by the same Player, constitute a Monopoly over those Titles by that Player and as such the Player can charge additional rent or usage fees. Also here is where is housed which Player owns a given Title, if any, purchase price, mortgage value, mortgage lifting price, whether or not the Title is currently in a state of being mortgaged, the cost to build a house or hotel, and rent prices.
 
-![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/Title.png)
+![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/games/boardgames/monopoly/Title.png)
 
 ##Game Playing Strategies
 This part of the implementation attempts to shed light on the kinds of strategies that different players employ during the game. It could consume a large amount of time attempting to automate how two players would negotiate on the price of a given property should one Player be interested in buying a Title currently owned by an opponent, and as such, I made no effort to implement such a buying/selling type of policy.
 
-![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/Strategy.png)
+![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/games/boardgames/monopoly/Strategy.png)
 
 ##Chance and Community Chest
 It turns out that these two decks of cards were fairly easy to implement since all of the variants of the cards that you can find between the two decks can be described as one of about nine different kinds. An interesting part of this implementation is that ActionCard instances do not themselves really take an interesting action. Instead, the concrete subclasses of ActionCard take a Monopoly (the game) instance and when one of these cards is dealt to a Player, the card is asked to `takeAction(Monopoly gameInProgress, Player player, DiceRollResult diceRollResult)` which results in the Monopoly game instance being called back in a double-dispatch kind of fashion to carry out the action prescribed on the dealt card.
 
 This is a pretty nice separation of concerns as the dealt ActionCard knows what it represents, and can instruct the Monopoly game in progress instance of what needs to occur, leaving the executing of that that needs to occur to be handled by the Monopoly game in progress rather than attempting to carry out the action itself. That would simply make the ActionCard have to have too much information, and quite frankly, very likely break encapsulation of data for which some other entity in the mix is actually responsible.
 
-![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/ActionCard.png)
+![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/games/boardgames/monopoly/ActionCard.png)
 
 Here is what the different concrete subclasses handle:
 
