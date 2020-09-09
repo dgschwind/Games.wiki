@@ -17,7 +17,7 @@ GameBoard houses much static information about the board itself including the av
 
 Player houses the information about which a Player should know about themselves such as their bank account balance, the properties, railroads, or utilities they own, the number of houses or hotels on each property, whether or not they hold a _Get out of Jail free_ card, and of course whether or not they are bankrupt. Once a Player is bankrupt, they cannot recover from that condition and are immediately eliminated from the game, turning over all of their assets to their debtor, be it the Bank or an opponent, at that time.
 
-![](https://github.com/dgschwind/Games/blob/master/src/org/douggschwind/games/boardgames/monopoly/Main.png)
+![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/games/boardgames/monopoly/Main.png)
 
 ##Board Spaces
 
