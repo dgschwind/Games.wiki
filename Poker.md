@@ -10,8 +10,7 @@ Also included are unit tests that prove that the logic is correct for determinin
 
 Directories present :
 * **simulation** : A bare bones Java application that demonstrate the playing of a given game that is specified by the end user, including the desired number of players. In this simulation, there are no opportunities for players to take cards such as what one would expect playing draw poker for example. Instead, the games assume the cards available to the player are those that have ended up in the players hand.
-* **src** : Source code, Domain Model, common classes such as Card.
-* **test** : Houses all of the JUnit test classes.
+* **src** : Source code, Domain Model, common classes such as Card. This is a maven project and as such you will find a **main** and a **test** directory within.
 
 # Domain Model
 One interesting aspect of this work was to try and encapsulate the order of what kind of hand (e.g. Four of a Kind) can beat another kind of hand without resorting to if statements and the like in client code. So, what I did instead was to implement the `HandStrength` hierarchy of classes depicted below, and they know internally which type of hand beats another kind of hand based upon rank alone. This works well in trying to determine which player has won a given hand, as _usually_ `HandStrength` (e.g. four Tens, or Full House with Aces) alone can determine the winner of a hand. But of course, there are times when say the strongest hands for a given game are two King high Flushes, and further evaluation is required to determine which of those two hands is actually stronger by comparing the second, third, fourth, and sometimes fifth highest card.
