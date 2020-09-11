@@ -23,5 +23,8 @@ In this alternate implementation, I make no changes to the Model itself. There r
 ## What I like about this implementation
 This is decidedly more the react way. Changing the state of a component causes the component to be re-rendered, and the logic for determining which player has won the game requires much fewer moving parts. I also like the conditional rendering of the `Play Again?` button.
 
+## What do I not like about this implementation
+First and foremost, we have Square components, and we introduce squareOwners state to the Board component. Would be ideal if the Square instances were consulted directly to see which Player owns which Square instance.
+
 # What about testing?
 Excellent point. More work forthcoming.
