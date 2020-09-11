@@ -21,13 +21,13 @@ This is a fair question. From what I can tell thus far, the answer is no. This i
 In this alternate implementation, I make no changes to the Model itself. There remains the initial `Square`, `Board`, and `Game` React Components.
 
 ## How this implementation works
-The `Square` component receives a click handler that is actually defined on the `Board` component. When a Square is clicked, and that Square is not already owned by a Player, the state of the Board is updated such that the Squares will be re-rendered, it will be known at that point if the game has ended in a tie, as well as if a winner of the game is then known. Iff the game is over do we conditionally render the `Play Again?` button that appears below the board grid.
+The `Square` component receives a click handler in its properties that is actually defined on the `Board` component. When a Square is clicked, and that Square is not already owned by a Player and the game is not already over, the state of the game is re-evaluated. The state of the Board is updated such that the Square components will be re-rendered, it will be known at that point if the game has ended in a tie, as well as if a winner of the game is then known. Iff the game is over do we conditionally render the `Play Again?` button that appears below the board grid.
 
 ## What I like about this implementation
 This is decidedly more the react way. Changing the state of a component causes the component to be re-rendered, and the logic for determining which player has won the game requires much fewer moving parts. I also like the conditional rendering of the `Play Again?` button.
 
 ## What do I not like about this implementation
-First and foremost, we have Square components, and we introduce squareOwners state to the Board component. Would be ideal if the Square instances were consulted directly to see which Player owns which Square instance.
+First and foremost, we have `Square` components, and we introduce `squareOwners` state to the `Board` component. Would be ideal if the `Square` instances were consulted directly to see which `Player` owns which `Square` instance.
 
 # What about testing?
 Excellent point. More work forthcoming.
