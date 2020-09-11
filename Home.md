@@ -14,6 +14,6 @@ Beyond the implementation of these games, I have also provided JUnit based unit 
 
 I have created a wiki page per type of game to present that content specifically for that context.
 
-* [[Monopoly|Monopoly]]
 * [[Poker based games|Poker]]
+* [[Monopoly|Monopoly]]
 * [[Tic Tac Toe]]
