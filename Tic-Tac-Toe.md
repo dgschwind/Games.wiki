@@ -16,5 +16,7 @@ This is a basic implementation of the game Tic Tac Toe, using React.js, such tha
 ## Is this the React way?
 This is a fair question. From what I can tell thus far, the answer is no. This implementation is much like an OO implementation in Swing where each component knows how to render itself on the client side. That is why use of ''refs'' is present, so that different components have access to component objects on which they depend and can ask questions of them. This does not appear to be the React way, the way that most experienced React developers would implement a tic-tac-toe game. More research on this particular topic is necessary.
 
-## What about testing?
+# Alternate Implementation
+
+# What about testing?
 Excellent point. More work forthcoming.
