@@ -17,6 +17,8 @@ This is a basic implementation of the game Tic Tac Toe, using React.js, such tha
 This is a fair question. From what I can tell thus far, the answer is no. This implementation is much like an OO implementation in Swing where each component knows how to render itself on the client side. That is why use of ''refs'' is present, so that different components have access to component objects on which they depend and can ask questions of them. This does not appear to be the React way, the way that most experienced React developers would implement a tic-tac-toe game. More research on this particular topic is necessary.
 
 # Alternate Implementation
+## Model
+In this alternate implementation, I make no changes to the Model itself. There remains the initial `Square`, `Board`, and `Game` React Components.
 
 # What about testing?
 Excellent point. More work forthcoming.
