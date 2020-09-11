@@ -21,7 +21,7 @@ This is a fair question. From what I can tell thus far, the answer is no. This i
 In this alternate implementation, I make no changes to the Model itself. There remains the initial `Square`, `Board`, and `Game` React Components.
 
 ## What I like about this implementation
-This is decidedly more the react way. Changing the state of a component causes the component to be re-rendered, and the logic for determining which player has won the game requires much fewer moving parts.
+This is decidedly more the react way. Changing the state of a component causes the component to be re-rendered, and the logic for determining which player has won the game requires much fewer moving parts. I also like the conditional rendering of the `Play Again?` button.
 
 # What about testing?
 Excellent point. More work forthcoming.
