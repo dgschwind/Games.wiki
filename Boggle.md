@@ -4,6 +4,6 @@ I have loved playing the game Boggle for years, but am not all that good at it. 
 
 # Implementation
 
-You will find all of the implementation classes in the org.douggschwind.games.dicegames.boggle package.
+You will find all of the implementation classes in the `org.douggschwind.games.dicegames.boggle` package.
 
 # Testing
