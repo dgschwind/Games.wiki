@@ -7,3 +7,5 @@ I have loved playing the game Boggle for years, but am not all that good at it. 
 You will find all of the implementation classes in the `org.douggschwind.games.dicegames.boggle` package.
 
 # Testing
+
+This is part of a standard maven project, so you will find all of the test classes in the `org.douggschwind.games.dicegames.boggle` package as well, under the `src/test` directory within this repository.
