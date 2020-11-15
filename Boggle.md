@@ -6,7 +6,8 @@ One implementation choice I made was to have partial word checking be fast. This
 
 * `DieLetter` : This class represents the selected letter for a given die in the game board. It includes support for the Qu letter combination that can appear on just one of the dice in the 4x4 game board configuration.
 * `BoggleDice` : This class houses the available 16 dice for a 4x4 game board and supports the game board being configured via its `shake()` method. The `shake()` method first randomly selects one of the remaining dice to be rolled and randomly rolls it settling it into the next position on the game board. This then results in the 16 dice randomly being located into the game board per `shake()` call, for simulating how the game is played in real life.
-* `LetterNode` : abc
+* `LetterNode` : An instance of this class represents a single letter in the n-ary tree. It knows of the letter it contains as well as all of its children, if any exist.
+* `WordTree` : This class houses the known set of valid words, as well as the n-ary tree for fast partial word lookup. Please see its `hasWordsThatBeginWith(String prefix)` method to see how this works.
 
 # Implementation
 
