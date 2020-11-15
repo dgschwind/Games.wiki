@@ -18,3 +18,7 @@ I have created a wiki page per type of game to present that content specifically
 * [[Monopoly|Monopoly]]
 * [[Boggle|Boggle]]
 * [[Tic Tac Toe]]
+
+### Testing
+
+This is a standard maven project, and you need only run `mvn clean compile test` or `mvn clean package` for example to compile all of the code in this repository and run all of its tests. All tests should pass.
