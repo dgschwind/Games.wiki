@@ -1,7 +1,6 @@
 I have loved playing the game Boggle for years, but am not all that good at it. I wondered how much would be involved to write some code that would randomly generate a game board like you do when shaking the dice in Boggle and then getting all the dice to settle into their positions on the board, and then seeing which words were actually present in that particular board.
 
-One implementation choice I made was to have partial word checking be fast. This implementation takes the `Set<String>` of valid words and composes an [[n-ary tree|https://leetcode.com/articles/introduction-to-n-ary-trees/]].
-e.g. If the word that is being composed starts with `ct`, 
+One implementation choice I made was to have partial word checking be fast. This implementation takes the `Set<String>` of valid words and composes an [[n-ary tree|https://leetcode.com/articles/introduction-to-n-ary-trees/]]. The tree is then consulted at runtime when calls to `hasWordsThatBeginWith(String prefix)` against the `WordTree` instance are made. e.g. If the word that is being composed starts with `ct`, the implementation first find the `LetterNode` for all the words that begin with the letter `c`, then looks amongst its children to see if any of them have a LetterNode for `t`.
 
 # Domain Model
 
