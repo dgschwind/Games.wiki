@@ -24,4 +24,4 @@ You will find all of the implementation classes in the `org.douggschwind.games.c
 
 # Testing
 
-This is part of a standard maven project, so you will find all of the test classes in the `org.douggschwind.games.chess` package as well, under the src/test directory within this repository.
+This is part of a standard maven project, so you will find all of the test classes in the `org.douggschwind.games.chess` package as well, under the `src/test` directory within this repository.
