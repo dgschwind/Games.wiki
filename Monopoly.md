@@ -13,15 +13,15 @@ For instance, here are the kinds of problems that one faces with trying to provi
 ## Top Level
 These are the top level constructs used in my solution for this game. `Monopoly` aims to stand on the shoulders of the API granted it from `GameBoard`, `Player`, `BoardSpace`, and others, and where logic cannot reside in those other places, the logic is housed in `Monopoly` itself.
 
-`GameBoard` houses much static information about the board itself including the available BoardSpaces, the order in which they are navigated, and the Chance and Community Chest decks of cards. `GameBoard` also maintains the BoardSpace on which each Player currently resides.
+`GameBoard` houses much static information about the board itself including the available BoardSpaces, the order in which they are navigated, and the Chance and Community Chest decks of cards. `GameBoard` also maintains the `BoardSpace` on which each Player currently resides.
 
-Player houses the information about which a Player should know about themselves such as their bank account balance, the properties, railroads, or utilities they own, the number of houses or hotels on each property, whether or not they hold a _Get out of Jail free_ card, and of course whether or not they are bankrupt. Once a Player is bankrupt, they cannot recover from that condition and are immediately eliminated from the game, turning over all of their assets to their debtor, be it the Bank or an opponent, at that time.
+`Player` houses the information about which a Player should know about themselves such as their bank account balance, the properties, railroads, or utilities they own, the number of houses or hotels on each property, whether or not they hold a _Get out of Jail free_ card, and of course whether or not they are bankrupt. Once a `Player` is bankrupt, they cannot recover from that condition and are immediately eliminated from the game, turning over all of their assets to their debtor, be it the Bank or an opponent, at that time.
 
 ![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/games/boardgames/monopoly/Main.png)
 
 ## Board Spaces
 
-A BoardSpace instance represents one of the 40 spaces on which a Player can land in the game of Monopoly. At a high level, some of these spaces are public spaces such as Go! or Free Parking, and others are spaces which can be privately held such as Properties, Railroads, or Utilities. Note that PrivateBoardSpace instances have a Title which can be a Title or a TitleDeed instance.
+A `BoardSpace` instance represents one of the 40 spaces on which a Player can land in the game of Monopoly. At a high level, some of these spaces are public spaces such as Go! or Free Parking, and others are spaces which can be privately held such as Properties, Railroads, or Utilities. Note that `PrivateBoardSpace` instances have a Title which can be a `Title` or a `TitleDeed` instance.
 
 This area of the implementation also leverages double dispatch wherein when a Player lands on a given BoardSpace, the BoardSpace instance is asked to `takeAction(Monopoly gameInProgress, Player player, int diceRollTotal)`, which in turn calls back upon a public method on the Monopoly class implemented specifically to handle that condition.
 
