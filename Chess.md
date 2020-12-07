@@ -23,3 +23,5 @@ Let me describe the Domain Model parts here below:
 You will find all of the implementation classes in the `org.douggschwind.games.chess` package.
 
 # Testing
+
+This is part of a standard maven project, so you will find all of the test classes in the `org.douggschwind.games.chess` package as well, under the src/test directory within this repository.
