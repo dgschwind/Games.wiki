@@ -38,15 +38,15 @@ This part of the implementation attempts to shed light on the kinds of strategie
 ![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/games/boardgames/monopoly/Strategy.png)
 
 ## Chance and Community Chest
-It turns out that these two decks of cards were fairly easy to implement since all of the variants of the cards that you can find between the two decks can be described as one of about nine different kinds. An interesting part of this implementation is that ActionCard instances do not themselves really take an interesting action. Instead, the concrete subclasses of ActionCard take a Monopoly (the game) instance and when one of these cards is dealt to a Player, the card is asked to `takeAction(Monopoly gameInProgress, Player player, DiceRollResult diceRollResult)` which results in the Monopoly game instance being called back in a double-dispatch kind of fashion to carry out the action prescribed on the dealt card.
+It turns out that these two decks of cards were fairly easy to implement since all of the variants of the cards that you can find between the two decks can be described as one of about nine different kinds. An interesting part of this implementation is that `ActionCard` instances do not themselves really take an interesting action. Instead, the concrete subclasses of `ActionCard` take a `Monopoly` (the game) instance and when one of these cards is dealt to a Player, the card is asked to `takeAction(Monopoly gameInProgress, Player player, DiceRollResult diceRollResult)` which results in the `Monopoly` game instance being called back in a double-dispatch kind of fashion to carry out the action prescribed on the dealt card.
 
-This is a pretty nice separation of concerns as the dealt ActionCard knows what it represents, and can instruct the Monopoly game in progress instance of what needs to occur, leaving the executing of that that needs to occur to be handled by the Monopoly game in progress rather than attempting to carry out the action itself. That would simply make the ActionCard have to have too much information, and quite frankly, very likely break encapsulation of data for which some other entity in the mix is actually responsible.
+This is a pretty nice separation of concerns as the dealt `ActionCard` knows what it represents, and can instruct the `Monopoly` game in progress instance of what needs to occur, leaving the executing of that that needs to occur to be handled by the `Monopoly` game in progress rather than attempting to carry out the action itself. That would simply make the `ActionCard` have to have too much information, and quite frankly, very likely break encapsulation of data for which some other entity in the mix is actually responsible.
 
 ![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/games/boardgames/monopoly/ActionCard.png)
 
 Here is what the different concrete subclasses handle:
 
-* `AdvanceToCard` - This class of ActionCards are those where the card says advance to Boardwalk or Illinois Ave, go back three spaces, nearest Utility, etc., including go directly to Jail.
+* `AdvanceToCard` - This class of `ActionCard` are those where the card says advance to Boardwalk or Illinois Ave, go back three spaces, nearest Utility, etc., including go directly to Jail.
 * `GetOutOfJailFreeCard` - Pretty straightforward here
 * `PerOpponentCreditCard` - The Player is to receive a payment from each of their opponents
 * `PlayerCreditCard` - The Player is to receive a payment from the Bank
