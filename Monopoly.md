@@ -28,7 +28,7 @@ This area of the implementation also leverages double dispatch wherein when a Pl
 ![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/games/boardgames/monopoly/BoardSpace.png)
 
 ## Monopoly Definitions
-This portion of the Domain Model serves to house what Titles (e.g. Park Place and Boardwalk) when held all by the same Player, constitute a Monopoly over those Titles by that Player and as such the Player can charge additional rent or usage fees. Also here is where is housed which Player owns a given Title, if any, purchase price, mortgage value, mortgage lifting price, whether or not the Title is currently in a state of being mortgaged, the cost to build a house or hotel, and rent prices.
+This portion of the Domain Model serves to house what `Title`s (e.g. Park Place and Boardwalk) when held all by the same `Player`, constitute a Monopoly over those Titles by that Player and as such the Player can charge additional rent or usage fees. Also here is where is housed which `Player` owns a given `Title`, if any, purchase price, mortgage value, mortgage lifting price, whether or not the `Title` is currently in a state of being mortgaged, the cost to build a house or hotel, and rent prices.
 
 ![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/games/boardgames/monopoly/Title.png)
 
