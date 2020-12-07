@@ -9,4 +9,6 @@ The Class Diagram for the classes, interfaces, and enums I used can be found imm
 
 # Implementation
 
+You will find all of the implementation classes in the `org.douggschwind.games.chess` package.
+
 # Testing
