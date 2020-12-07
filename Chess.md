@@ -7,6 +7,10 @@ The Class Diagram for the classes, interfaces, and enums I used can be found imm
 
 ![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/games/chess/chess.png)
 
+Let me describe the Domain Model parts here below:
+* `Chess` : A rudimentary implementation of the game of Chess that allows alternating players to make moves by identifying from and to squares that are involved in a move, and then verifying that the move is in fact permitted before allowing the move to be carried out. If the move is not permitted, an error message is sent to `stderr` to inform the user that the identified move is not valid. As moves are executed, the updated state of the game is printed to `stdout` so that the next player to make a move can see the updated state of the game.
+* `ChessBoard` : A collection of `Square` instances that represent the state of the game.
+
 # Implementation
 
 You will find all of the implementation classes in the `org.douggschwind.games.chess` package.
