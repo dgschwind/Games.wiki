@@ -15,6 +15,8 @@ Let me describe the Domain Model parts here below:
 * `ChessPiece` : This abstract class represents any given type of Chess Piece, whether it be a `Pawn`, 'Rook', `Knight`, `Bishop`, `Queen`, or `King`. It houses several methods that the different subclasses need at runtime that afford a once and only once implementation.
 * `Pawn` : Supports all Pawn behavior including the [En Passant](https://www.chess.com/terms/en-passant) move, and how an instance of the class can move once it reaches the far side of the game board.
 * `Rook`, `Knight`, `Bishop`, `Queen`, `King` : Support standard movement and capturing, including Queen side Castling and King side Castling. Of note here is that these classes all implement the `CaptureUponAdvance` interface, which has a default method implementation readily available for the implementors as needed. This concept is reified to make it explicit that these pieces capture this way, which is different than how a `Pawn` is allowed to capture pieces.
+* `CommonMove` : This is the type of move in Chess where one chess piece is moved from one Square to another, assuming such a move is permitted.
+* `CastlingMove` : Supports Queen side Castling or King side Castling.
 
 # Implementation
 
