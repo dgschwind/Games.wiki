@@ -11,7 +11,9 @@ Let me describe the Domain Model parts here below:
 * `Chess` : A rudimentary implementation of the game of Chess that allows alternating players to make moves by identifying from and to squares that are involved in a move, and then verifying that the move is in fact permitted before allowing the move to be carried out. If the move is not permitted, an error message is sent to `stderr` to inform the user that the identified move is not valid. As moves are executed, the updated state of the game is printed to `stdout` so that the next player to make a move can see the updated state of the game.
 * `BoardPosition` : This is a value object that is used to identify a given `Row` and `Column` on the game board.
 * `Square` : This represents a given square within the game board that knows the `ChessPiece` that occupies the square, if in fact the instance is in fact occupied. A `Square` does not know of its relation to any other `Square` instances that comprise the game board.
-* `ChessBoard` : A collection of `Square` instances that represent the state of the game.
+* `ChessBoard` : A collection of `Square` instances that represent the state of the game board.
+* `ChessPiece` : This abstract class represents any given type of Chess Piece, whether it be a `Pawn`, 'Rook', `Knight`, `Bishop`, `Queen`, or `King`. It houses several methods that the different subclasses need at runtime that afford a once and only once implementation.
+* `Pawn` : Supports all Pawn behavior including the [En Passant|https://www.chess.com/terms/en-passant] move, and how an instance of the class can move once it reaches the far side of the game board.
 
 # Implementation
 
