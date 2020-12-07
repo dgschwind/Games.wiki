@@ -13,7 +13,7 @@ Let me describe the Domain Model parts here below:
 * `Square` : This represents a given square within the game board that knows the `ChessPiece` that occupies the square, if in fact the instance is in fact occupied. A `Square` does not know of its relation to any other `Square` instances that comprise the game board.
 * `ChessBoard` : A collection of `Square` instances that represent the state of the game board.
 * `ChessPiece` : This abstract class represents any given type of Chess Piece, whether it be a `Pawn`, 'Rook', `Knight`, `Bishop`, `Queen`, or `King`. It houses several methods that the different subclasses need at runtime that afford a once and only once implementation.
-* `Pawn` : Supports all Pawn behavior including the [En Passant|https://www.chess.com/terms/en-passant] move, and how an instance of the class can move once it reaches the far side of the game board.
+* `Pawn` : Supports all Pawn behavior including the [En Passant](https://www.chess.com/terms/en-passant) move, and how an instance of the class can move once it reaches the far side of the game board.
 
 # Implementation
 
