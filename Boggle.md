@@ -6,7 +6,7 @@ One implementation choice I made was to have partial word checking be fast. This
 
 The Class Diagram for the classes, interfaces, and enums I used can be found immediately below.
 
-![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/dicegames/boggle/boggle.png)
+![](https://github.com/dgschwind/Games/blob/master/src/main/java/org/douggschwind/games/dicegames/boggle/boggle.png)
 
 * `DieLetter` : This class represents the selected letter for a given die in the game board. It includes support for the Qu letter combination that can appear on just one of the dice in the 4x4 game board configuration.
 * `BoggleDice` : This class and its two subclasses house the supported dice for a 4x4 or 5x5 game board, including the random configuration of a game board via its `shake()` method. The `shake()` method first randomly selects one of the remaining dice to be rolled and randomly rolls it settling it into the next position on the game board. This then results in the dice randomly being located into the game board per `shake()` call, for simulating how the game is played in real life.
